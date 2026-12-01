@@ -13,5 +13,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 - Estoy editando la segunda rama
+hola sigo editando tanto main como esta rama 
 - HOLA
 - ¿Como estáis?
